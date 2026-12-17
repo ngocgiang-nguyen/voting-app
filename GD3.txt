@@ -1,0 +1,12 @@
+﻿Làm giai đoạn 3: màn hình trình chiếu /present/{session_id}, theo mục "Màn hình trình chiếu" trong CLAUDE.md.
+
+- Lúc chờ: QR lớn, địa chỉ, mã phiên, số thiết bị đang mở.
+- Lúc chạy: câu hỏi, số phiếu trên số thiết bị, QR nhỏ ở góc cho người vào trễ, biểu đồ khi bật.
+- single và multiple: thanh ngang kèm số phiếu và %. Với multiple, ghi rõ % tính trên số người trả lời.
+- scale: phân bố 5 mức, kèm trung vị và trung bình.
+- pace=self: xem tổng quan mọi câu, bấm một câu để phóng to.
+- Cập nhật bằng cách đổi độ dài thanh có sẵn, không vẽ lại cả trang.
+- /admin có ô sửa public_base_url; sửa xong thì QR đổi ngay, không cần khởi động lại.
+
+Xong thì chạy app, chạy scripts/loadtest.py với một phiên thử và dán kết quả thật.
+Lập kế hoạch trước, chờ tôi duyệt.

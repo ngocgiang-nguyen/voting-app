@@ -1,0 +1,15 @@
+﻿Đọc CLAUDE.md và app/schema.sql. Làm giai đoạn 1: khung app, đăng nhập, quản trị khảo sát.
+
+Phạm vi:
+- requirements.txt và requirements-dev.txt (ghim phiên bản), app/db.py, app/main.py, GET /healthz.
+- Lệnh python -m app.hash_password: nhập mật khẩu ẩn, in ra chuỗi argon2.
+- Chạy dev đọc .env bằng python-dotenv. Viết README.md chỉ tôi cách tạo .env cho máy dev.
+- Đăng nhập một tài khoản giảng viên, cookie phiên 12 giờ. Sai quá 10 lần trong 15 phút từ một IP
+  thì tạm chặn IP đó; cookie còn hạn không bị ảnh hưởng.
+- /admin: tạo, sửa, nhân bản, xóa survey; 4 loại câu hỏi single, multiple, scale, text; đổi thứ tự câu.
+- Tạo phiên từ survey: nhãn lớp, pace, identity (mỗi chế độ kèm một câu giải thích),
+  ô dán danh sách lớp từ Excel (mã SV, họ tên), không bắt buộc.
+- Mã phiên 6 ký tự, bỏ các ký tự dễ nhầm 0 O 1 I L.
+
+Chưa làm trang sinh viên và màn hình chiếu.
+Lập kế hoạch, nêu chỗ nào trong CLAUDE.md còn mơ hồ, chờ tôi duyệt.

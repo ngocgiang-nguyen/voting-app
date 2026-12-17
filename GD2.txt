@@ -1,0 +1,18 @@
+﻿Làm giai đoạn 2: trang sinh viên và nhận phiếu. Viết test cho app/voting.py trước khi viết route.
+
+Test bắt buộc:
+- 20 luồng cùng gửi phiếu từ một thiết bị: đúng 1 phiếu trong DB, ở cả ba chế độ identity.
+- code_private: sau 30 phiếu, mọi dòng ballots có voter_key, student_code, created_at đều NULL;
+  participation có đúng 30 mã.
+- Mã không có trong danh sách lớp: 422. Thiết bị thứ hai dùng mã đã gắn: 409.
+- Chọn quá max_choices, option của câu khác, scale ngoài 1-5, text rỗng hoặc quá 100 ký tự: 422.
+- pace=live: gửi phiếu cho câu không phải câu hiện tại: 409 closed.
+
+Giao diện:
+- live: hiện một câu, tự đổi theo câu đang mở; lúc chờ hiện "Đợi giảng viên mở câu tiếp theo".
+- self: gửi từng câu, hiện tiến độ; tải lại trang vẫn giữ các câu đã trả lời.
+- Đầu trang có một dòng nói rõ giảng viên có xem được ai chọn gì hay không.
+- Trang quản trị có nút gỡ một mã SV khỏi thiết bị, dùng khi sinh viên gõ nhầm mã người khác.
+
+WebSocket và cách gọi lại state theo đúng hợp đồng API trong CLAUDE.md.
+Lập kế hoạch trước, chờ tôi duyệt.
